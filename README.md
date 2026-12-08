@@ -1,21 +1,31 @@
 # tsu-from-scratch
 
-I am learning how thermodynamic sampling units (TSUs) work, starting from zero, until I understand them well enough to contribute to the field.
+I am learning how thermodynamic sampling units (TSUs) work, starting from zero, until I am a verifiable expert on them.
 
-## Goal
+## Mission
 
-Get so good at this that I can't be ignored: people in thermodynamic computing want me in the field and want to invest in me, because they expect valuable contributions.
+Become someone people in thermodynamic computing want in the field and want to invest in, because my public work shows I understand TSUs with no dangerous holes.
+
+The first target is Extropic's [TSU 101: An Entirely New Type of Computing Hardware](https://extropic.ai/writing/tsu-101-an-entirely-new-type-of-computing-hardware) (2025-10-29). It is done when:
+
+1. **Understood.** I can explain every claim in the article without notes, survive examiner questions on each one, and say where each claim stops being true.
+2. **Reproduced.** I wrote my own small experiment from the article's math, it runs, and anyone can rerun it and get my result.
+3. **Published.** A write-up in my own words, with the experiment, is public.
+4. **Checked by a human.** Someone working in the field has read it and found no fundamental error.
+
+After that, I pick the next target. I don't plan further ahead than one target.
 
 ## How
 
-- AI is my tutor, not my ghostwriter. I write every explanation and the core code myself.
-- I don't plan the whole path ahead. I take the next step, show I understand it, then move on.
+- AI is my tutor and examiner, not my ghostwriter. I write every explanation and the core code myself.
 - I don't move on until I've been tested for dangerous holes: misconceptions an expert would distrust. Holes found are tracked in the open.
-- AI testing is the first filter, not the last word. The real check is people in the field reviewing my work and finding no fundamental errors.
+- Concepts I passed get re-tested later, so the knowledge doesn't fade.
+- AI testing is the first filter, not the last word. The real check is people in the field reviewing my work.
 - Everything is public, so anyone can check what I understand and how I got there.
 
 ## Where to look
 
 - `log/`: one entry per session, written by me. What I learned, what confused me, how I resolved it.
+- `concepts.md`: concepts I passed, with the date each was last tested.
 - `gaps.md`: holes found in my understanding, open and closed. Resolutions written by me.
 - `AGENTS.md`: the rules any AI must follow in this repo.
