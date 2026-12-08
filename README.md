@@ -10,8 +10,8 @@ The first target is Extropic's [TSU 101: An Entirely New Type of Computing Hardw
 
 1. **Understood.** I can explain every claim in the article without notes, survive examiner questions on each one, and say where each claim stops being true.
 2. **Reproduced.** I wrote my own small experiment from the article's math, it runs, and anyone can rerun it and get my result.
-3. **Published.** A write-up in my own words, with the experiment, is public.
-4. **Checked by a human.** Someone working in the field has read it and found no fundamental error.
+3. **Published.** A video on YouTube of me explaining what I learned and showing the experiment, in my own words, without reading a script. The video links to this repo, and this repo links to the video.
+4. **Checked by a human.** Someone working in the field has watched it and found no fundamental error.
 
 After that, I pick the next target. I don't plan further ahead than one target.
 
