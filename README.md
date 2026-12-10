@@ -18,10 +18,18 @@ After that, I pick the next target. I don't plan further ahead than one target.
 ## How
 
 - AI is my tutor and examiner, not my ghostwriter. I write every explanation and the core code myself.
+- AI plans the path and tracks my gaps and progress. My job is to show up daily and do the work.
 - I don't move on until I've been tested for dangerous holes: misconceptions an expert would distrust. Holes found are tracked in the open.
 - Concepts I passed get re-tested later, so the knowledge doesn't fade.
 - AI testing is the first filter, not the last word. The real check is people in the field reviewing my work.
 - Everything is public, so anyone can check what I understand and how I got there.
+
+## Routine
+
+- One session a day, right after exercise, up to 60 minutes.
+- Minimum on a bad day: 10 minutes and a 3-line log. That still counts.
+- Never miss two days in a row. Weak sessions are fine; missing sessions are not.
+- Deadline for the current target: set at session 14, from my real pace.
 
 ## Where to look
 
