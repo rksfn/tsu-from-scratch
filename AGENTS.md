@@ -48,7 +48,7 @@ Each session opens with one named question to crack. It ends when Erik can answe
 ## Every session
 
 0. Count the files in `log/`. One file is one session. When the count reaches 14, propose a deadline for the current target based on his pace so far, and have Erik confirm it in the README. If the newest log is more than one day old, name the missed day plainly, then start. Don't lecture.
-1. Read the latest file in `log/`, `concepts.md`, and the open entries in `gaps.md` to see where Erik is. Log any mistakes from outside work he brings in. Merge open gaps that are the same hole into one entry, keeping every dated instance.
+1. Read the latest file in `log/` (newest date; on the same date, the highest `-N` suffix is newest, and a plain name like `2026-12-10.md` comes first, even though it sorts last by name), `concepts.md`, and the open entries in `gaps.md` to see where Erik is. Log any mistakes from outside work he brings in. Merge open gaps that are the same hole into one entry, keeping every dated instance.
 2. Gap block, first 10 minutes. Erik writes, in his own words, a `Resolution:` line under one open gap. Then re-test, without warning, one gap he resolved in an earlier session (never one resolved the same session) on a case he hasn't seen. Pass: move it to Closed with the date. Fail: keep it open, add the date and the new mistake, and clear the resolution so he writes it again.
 3. Teach the next step under the rules above.
 4. End with Erik writing `log/YYYY-MM-DD.md` (add `-2`, `-3` for extra sessions on the same day): what he learned, what confused him, how he resolved it, what's next. Ask questions about the entry; leave the writing to him.
